@@ -10,7 +10,7 @@ To design and build a provider-agnostic LLM client using the Strategy/Adapter de
 
 ## Project Structure
 ```text
-week2/
+week-2/
 ├── .env               # Stores GEMINI_API_KEY
 ├── .gitignore         # Keeps secrets out of version control
 ├── llm_client.py      # Core interfaces, GeminiProvider, OllamaProvider, LLMClient

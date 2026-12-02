@@ -11,7 +11,7 @@ To establish an automated evaluation baseline (v0.1) for an LLM (`llama3.2` via 
 
 ## Project Structure
 ```text
-week6/
+week-6/
 ├── .gitignore             # Ignores cache and temporary files
 ├── requirements.txt       # requests
 ├── golden_set.json        # Curated evaluation dataset

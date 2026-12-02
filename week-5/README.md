@@ -11,7 +11,7 @@ To model, evaluate, and test token economics, API quota limits (RPM/TPM), and co
 
 ## Project Structure
 ```text
-week5/
+week-5/
 ├── .env                 # Environment variables (pricing, RPM/TPM limits, budget targets)
 ├── .gitignore           # Ignores .env and cache
 ├── requirements.txt     # python-dotenv

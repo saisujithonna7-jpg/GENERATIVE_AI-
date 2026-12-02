@@ -12,7 +12,7 @@ To extend the provider-agnostic client by adding full observability and monitori
 
 ## Project Structure
 ```text
-week3/
+week-3/
 ├── .env               # GEMINI_API_KEY, MONGODB_URI, pricing rates
 ├── .gitignore         # Prevents committing .env and cache
 ├── usage_logger.py    # MongoDB connection and usage logging logic

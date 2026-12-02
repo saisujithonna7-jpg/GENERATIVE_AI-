@@ -13,7 +13,7 @@ class MONGOLOGGER:
         mongo_uri = os.getenv("MONGODB_URI")
         if not mongo_uri or "<db_username>" in mongo_uri or "<cluster-address>" in mongo_uri:
             raise ValueError(
-                "MONGODB_URI is not configured in week3/.env. "
+                "MONGODB_URI is not configured in week-3/.env. "
                 "Please replace <db_username>, <db_password>, and <cluster-address> "
                 "with your MongoDB Atlas connection string."
             )

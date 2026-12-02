@@ -12,7 +12,7 @@ To implement and compare three major subword tokenization algorithms—**Byte Pa
 
 ## Project Structure
 ```text
-week4/
+week-4/
 ├── .gitignore               # Ignores .venv and cache
 ├── requirements.txt         # transformers, sentencepiece
 └── tokenizer_comparison.py  # Script comparing all three tokenizers

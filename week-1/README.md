@@ -10,7 +10,7 @@ To set up the development environment, securely configure API credentials, and g
 
 ## Project Structure
 ```text
-week1/
+week-1/
 ├── .env               # Stores GEMINI_API_KEY (git-ignored)
 ├── .gitignore         # Ignores sensitive environment files
 ├── main.py            # Main application script
@@ -25,7 +25,7 @@ week1/
    ```
 
 2. **Configure `.env` file:**
-   Create a `.env` file in `week1/`:
+   Create a `.env` file in `week-1/`:
    ```env
    GEMINI_API_KEY=your_actual_gemini_api_key
    ```

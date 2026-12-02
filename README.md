@@ -14,6 +14,8 @@ This repository contains lab experiments covering end-to-end Generative AI conce
 | [**Week 4**](week4/README.md) | **Tokenizer Lab: BPE vs. WordPiece vs. SentencePiece** | Comparing subword tokenizers across English, Telugu, and Hindi scripts. | Hugging Face Transformers, SentencePiece |
 | [**Week 5**](week5/README.md) | **LLM Feature Budget and Capacity Planning** | Modeling token economics, RPM/TPM limits, cost estimation, and capacity planning with unit tests. | Python, dataclasses, unittest, python-dotenv |
 | [**Week 6**](week6/README.md) | **Golden Question Set Baseline Evaluation** | Evaluating local LLM (`llama3.2`) answers against a curated golden dataset with keyword coverage scoring. | Python, Ollama REST API, requests, CSV |
+| [**Week 7**](week-7/README.md) | **Next-Token Prediction & Logits Inspection** | Inspecting next-token logits and top-k softmax probabilities using GPT-2. | Python, PyTorch, Hugging Face Transformers |
+| [**Week 8**](week-8/README.md) | **Scaled Dot-Product & Multi-Head Attention** | Implementing Scaled Dot-Product Attention (with causal masking) and Multi-Head Attention from scratch. | Python, PyTorch (`torch.nn`) |
 
 ---
 

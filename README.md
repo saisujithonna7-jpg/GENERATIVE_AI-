@@ -16,6 +16,7 @@ This repository contains lab experiments covering end-to-end Generative AI conce
 | [**Week 6**](week-6/README.md) | **Golden Question Set Baseline Evaluation** | Evaluating local LLM (`llama3.2`) answers against a curated golden dataset with keyword coverage scoring. | Python, Ollama REST API, requests, CSV |
 | [**Week 7**](week-7/README.md) | **Next-Token Prediction & Logits Inspection** | Inspecting next-token logits and top-k softmax probabilities using GPT-2. | Python, PyTorch, Hugging Face Transformers |
 | [**Week 8**](week-8/README.md) | **Scaled Dot-Product & Multi-Head Attention** | Implementing Scaled Dot-Product Attention (with causal masking) and Multi-Head Attention from scratch. | Python, PyTorch (`torch.nn`) |
+| [**Week 9**](week-9/README.md) | **Attention Visualization (BERT vs. GPT-2)** | Extracting and visualizing self-attention heatmaps, causal masking, and sink tokens across BERT and GPT-2. | Python, PyTorch, Transformers, Matplotlib |
 
 ---
 

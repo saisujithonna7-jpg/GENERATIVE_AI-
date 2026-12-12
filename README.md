@@ -17,6 +17,8 @@ This repository contains lab experiments covering end-to-end Generative AI conce
 | [**Week 7**](week-7/README.md) | **Next-Token Prediction & Logits Inspection** | Inspecting next-token logits and top-k softmax probabilities using GPT-2. | Python, PyTorch, Hugging Face Transformers |
 | [**Week 8**](week-8/README.md) | **Scaled Dot-Product & Multi-Head Attention** | Implementing Scaled Dot-Product Attention (with causal masking) and Multi-Head Attention from scratch. | Python, PyTorch (`torch.nn`) |
 | [**Week 9**](week-9/README.md) | **Attention Visualization (BERT vs. GPT-2)** | Extracting and visualizing self-attention heatmaps, causal masking, and sink tokens across BERT and GPT-2. | Python, PyTorch, Transformers, Matplotlib |
+| [**Week 10**](week-10/README.md) | **Three Transformer Families (BERT vs. DistilGPT-2 vs. Flan-T5)** | FastAPI web app comparing encoder, decoder, and encoder-decoder transformers on DSA prompts. | FastAPI, Uvicorn, Transformers, PyTorch |
+| [**Week 11**](week-11/README.md) | **Decoding Strategies & Sampling Sweep** | Interactive sampling inspector and automated decoding sweep (`greedy`, `temperature`, `top_k`, `top_p`) on Qwen2.5-0.5B-Instruct. | FastAPI, Transformers, Pandas, Matplotlib |
 
 ---
 
